@@ -8,7 +8,7 @@ nuke-component-doafter-warning = Вы начинаете перебирать п
 # Nuke UI
 nuke-user-interface-title = Ядерная боеголовка
 nuke-disk-component-microwave = The disk sparks and fizzles a bit, but seems mostly unharmed?
-nuke-user-interface-arm-button = ВЗВЕСТИ
+nuke-user-interface-arm-button = ПОДНЯТЬ ФРИК СТЕЙШН
 nuke-user-interface-disarm-button = ОБЕЗВРЕДИТЬ
 nuke-user-interface-anchor-button = ЗАКРЕПИТЬ
 nuke-user-interface-eject-button = ИЗВЛЕЧЬ
